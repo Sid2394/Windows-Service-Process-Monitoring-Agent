@@ -1,0 +1,10 @@
+[
+    "powershell.exe",
+    "cmd.exe",
+    "nmap.exe",
+    "mimikatz.exe",
+    "wireshark.exe",
+    "netcat.exe",
+    "hydra.exe",
+    "john.exe"
+]

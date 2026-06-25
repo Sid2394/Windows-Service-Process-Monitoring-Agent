@@ -1,0 +1,515 @@
+2026-06-25 19:36:02,061 | INFO | CPU Usage : 12.7%
+2026-06-25 19:36:02,062 | INFO | Memory Usage : 62.5%
+2026-06-25 19:36:02,063 | INFO | Disk Usage : 90.6%
+2026-06-25 19:36:02,064 | WARNING | Disk Usage High : 90.6%
+2026-06-25 19:38:53,351 | INFO | CPU Usage : 6.0%
+2026-06-25 19:38:53,352 | INFO | Memory Usage : 61.6%
+2026-06-25 19:38:53,353 | INFO | Disk Usage : 90.6%
+2026-06-25 19:38:53,356 | WARNING | Disk Usage High : 90.6%
+2026-06-25 19:38:54,398 | CRITICAL | Blacklisted Process : powershell.exe
+2026-06-25 19:39:00,404 | INFO | CPU Usage : 6.0%
+2026-06-25 19:39:00,406 | INFO | Memory Usage : 61.4%
+2026-06-25 19:39:00,408 | INFO | Disk Usage : 90.6%
+2026-06-25 19:39:00,409 | WARNING | Disk Usage High : 90.6%
+2026-06-25 19:39:01,439 | CRITICAL | Blacklisted Process : powershell.exe
+2026-06-25 19:39:07,444 | INFO | CPU Usage : 4.7%
+2026-06-25 19:39:07,446 | INFO | Memory Usage : 61.5%
+2026-06-25 19:39:07,447 | INFO | Disk Usage : 90.6%
+2026-06-25 19:39:07,449 | WARNING | Disk Usage High : 90.6%
+2026-06-25 19:39:08,456 | INFO | New Process Started : lenovovantage-(smartpaneladdin).exe
+2026-06-25 19:39:08,458 | INFO | New Process Started : lenovovantage-(lenovoauthenticationaddin).exe
+2026-06-25 19:39:08,459 | INFO | New Process Started : lenovovantage-(modernpreloadaddin).exe
+2026-06-25 19:39:08,460 | INFO | New Process Started : lenovovantage-(lenovosecurityaddin).exe
+2026-06-25 19:39:08,460 | CRITICAL | Blacklisted Process : powershell.exe
+2026-06-25 19:39:14,465 | INFO | CPU Usage : 19.7%
+2026-06-25 19:39:14,467 | INFO | Memory Usage : 62.3%
+2026-06-25 19:39:14,470 | INFO | Disk Usage : 90.6%
+2026-06-25 19:39:14,473 | WARNING | Disk Usage High : 90.6%
+2026-06-25 19:39:15,485 | INFO | New Process Started : lenovovantage-(smartdisplayaddin).exe
+2026-06-25 19:39:15,487 | INFO | Process Stopped : lenovovantage-(smartpaneladdin).exe
+2026-06-25 19:39:15,497 | INFO | Process Stopped : lenovovantage-(lenovoauthenticationaddin).exe
+2026-06-25 19:39:15,499 | INFO | Process Stopped : lenovovantage-(modernpreloadaddin).exe
+2026-06-25 19:39:15,504 | CRITICAL | Blacklisted Process : powershell.exe
+2026-06-25 19:39:21,527 | INFO | CPU Usage : 3.8%
+2026-06-25 19:39:21,529 | INFO | Memory Usage : 62.3%
+2026-06-25 19:39:21,531 | INFO | Disk Usage : 90.6%
+2026-06-25 19:39:21,532 | WARNING | Disk Usage High : 90.6%
+2026-06-25 19:39:22,549 | CRITICAL | Blacklisted Process : powershell.exe
+2026-06-25 19:39:28,564 | INFO | CPU Usage : 15.6%
+2026-06-25 19:39:28,566 | INFO | Memory Usage : 62.3%
+2026-06-25 19:39:28,568 | INFO | Disk Usage : 90.6%
+2026-06-25 19:39:28,569 | WARNING | Disk Usage High : 90.6%
+2026-06-25 19:39:29,583 | INFO | New Process Started : lenovovantage-(smartpaneladdin).exe
+2026-06-25 19:39:29,586 | INFO | New Process Started : lenovovantage-(lenovoauthenticationaddin).exe
+2026-06-25 19:39:29,592 | INFO | New Process Started : lenovovantage-(modernpreloadaddin).exe
+2026-06-25 19:39:29,596 | CRITICAL | Blacklisted Process : powershell.exe
+2026-06-25 19:39:35,624 | INFO | CPU Usage : 12.0%
+2026-06-25 19:39:35,626 | INFO | Memory Usage : 62.3%
+2026-06-25 19:39:35,628 | INFO | Disk Usage : 90.6%
+2026-06-25 19:39:35,630 | WARNING | Disk Usage High : 90.6%
+2026-06-25 19:39:36,643 | INFO | Process Stopped : lenovovantage-(smartdisplayaddin).exe
+2026-06-25 19:39:36,646 | CRITICAL | Blacklisted Process : powershell.exe
+2026-06-25 19:39:42,672 | INFO | CPU Usage : 11.6%
+2026-06-25 19:39:42,679 | INFO | Memory Usage : 61.9%
+2026-06-25 19:39:42,681 | INFO | Disk Usage : 90.6%
+2026-06-25 19:39:42,695 | WARNING | Disk Usage High : 90.6%
+2026-06-25 19:39:43,709 | INFO | Process Stopped : lenovovantage-(smartpaneladdin).exe
+2026-06-25 19:39:43,711 | INFO | Process Stopped : lenovovantage-(lenovoauthenticationaddin).exe
+2026-06-25 19:39:43,712 | INFO | Process Stopped : lenovovantage-(modernpreloadaddin).exe
+2026-06-25 19:39:43,714 | INFO | Process Stopped : lenovovantage-(lenovosecurityaddin).exe
+2026-06-25 19:39:43,716 | CRITICAL | Blacklisted Process : powershell.exe
+2026-06-25 19:39:49,723 | INFO | CPU Usage : 3.1%
+2026-06-25 19:39:49,726 | INFO | Memory Usage : 61.9%
+2026-06-25 19:39:49,729 | INFO | Disk Usage : 90.6%
+2026-06-25 19:39:49,733 | WARNING | Disk Usage High : 90.6%
+2026-06-25 19:39:50,741 | INFO | New Process Started : calc.exe
+2026-06-25 19:39:50,744 | INFO | New Process Started : smartscreen.exe
+2026-06-25 19:39:50,748 | CRITICAL | Blacklisted Process : powershell.exe
+2026-06-25 19:39:56,765 | INFO | CPU Usage : 12.7%
+2026-06-25 19:39:56,768 | INFO | Memory Usage : 62.6%
+2026-06-25 19:39:56,771 | INFO | Disk Usage : 90.6%
+2026-06-25 19:39:56,774 | WARNING | Disk Usage High : 90.6%
+2026-06-25 19:39:57,785 | INFO | New Process Started : calculatorapp.exe
+2026-06-25 19:39:57,786 | INFO | Process Stopped : calc.exe
+2026-06-25 19:39:57,788 | CRITICAL | Blacklisted Process : powershell.exe
+2026-06-25 19:40:03,795 | INFO | CPU Usage : 15.7%
+2026-06-25 19:40:03,797 | INFO | Memory Usage : 62.6%
+2026-06-25 19:40:03,798 | INFO | Disk Usage : 90.6%
+2026-06-25 19:40:03,798 | WARNING | Disk Usage High : 90.6%
+2026-06-25 19:40:04,804 | INFO | New Process Started : lenovovantage-(lenovosecurityaddin).exe
+2026-06-25 19:40:04,805 | INFO | New Process Started : lenovovantage-(lenovoauthenticationaddin).exe
+2026-06-25 19:40:04,806 | INFO | New Process Started : lenovovantage-(modernpreloadaddin).exe
+2026-06-25 19:40:04,807 | CRITICAL | Blacklisted Process : powershell.exe
+2026-06-25 19:40:10,811 | INFO | CPU Usage : 13.4%
+2026-06-25 19:40:10,813 | INFO | Memory Usage : 63.0%
+2026-06-25 19:40:10,815 | INFO | Disk Usage : 90.6%
+2026-06-25 19:40:10,826 | WARNING | Disk Usage High : 90.6%
+2026-06-25 19:40:11,837 | INFO | New Process Started : lenovovantage-(smartpaneladdin).exe
+2026-06-25 19:40:11,840 | CRITICAL | Blacklisted Process : powershell.exe
+2026-06-25 19:40:17,864 | INFO | CPU Usage : 6.7%
+2026-06-25 19:40:17,867 | INFO | Memory Usage : 62.8%
+2026-06-25 19:40:17,871 | INFO | Disk Usage : 90.6%
+2026-06-25 19:40:17,881 | WARNING | Disk Usage High : 90.6%
+2026-06-25 19:40:18,909 | INFO | New Process Started : lenovovantage-(smartdisplayaddin).exe
+2026-06-25 19:40:18,913 | INFO | Process Stopped : lenovovantage-(smartpaneladdin).exe
+2026-06-25 19:40:18,918 | INFO | Process Stopped : lenovovantage-(lenovoauthenticationaddin).exe
+2026-06-25 19:40:18,920 | INFO | Process Stopped : lenovovantage-(modernpreloadaddin).exe
+2026-06-25 19:40:18,926 | CRITICAL | Blacklisted Process : powershell.exe
+2026-06-25 19:40:24,943 | INFO | CPU Usage : 5.1%
+2026-06-25 19:40:24,945 | INFO | Memory Usage : 62.5%
+2026-06-25 19:40:24,947 | INFO | Disk Usage : 90.6%
+2026-06-25 19:40:24,949 | WARNING | Disk Usage High : 90.6%
+2026-06-25 19:40:25,967 | CRITICAL | Blacklisted Process : powershell.exe
+2026-06-25 19:40:31,977 | INFO | CPU Usage : 10.0%
+2026-06-25 19:40:31,980 | INFO | Memory Usage : 62.6%
+2026-06-25 19:40:31,983 | INFO | Disk Usage : 90.6%
+2026-06-25 19:40:31,985 | WARNING | Disk Usage High : 90.6%
+2026-06-25 19:40:32,995 | INFO | New Process Started : lenovovantage-(smartpaneladdin).exe
+2026-06-25 19:40:32,997 | INFO | New Process Started : lenovovantage-(lenovoauthenticationaddin).exe
+2026-06-25 19:40:33,001 | INFO | New Process Started : lenovovantage-(modernpreloadaddin).exe
+2026-06-25 19:40:33,003 | CRITICAL | Blacklisted Process : powershell.exe
+2026-06-25 19:40:39,017 | INFO | CPU Usage : 12.6%
+2026-06-25 19:40:39,024 | INFO | Memory Usage : 62.7%
+2026-06-25 19:40:39,027 | INFO | Disk Usage : 90.6%
+2026-06-25 19:40:39,032 | WARNING | Disk Usage High : 90.6%
+2026-06-25 19:40:40,068 | INFO | Process Stopped : lenovovantage-(smartdisplayaddin).exe
+2026-06-25 19:40:40,070 | CRITICAL | Blacklisted Process : powershell.exe
+2026-06-25 19:40:46,078 | INFO | CPU Usage : 5.6%
+2026-06-25 19:40:46,080 | INFO | Memory Usage : 62.1%
+2026-06-25 19:40:46,082 | INFO | Disk Usage : 90.6%
+2026-06-25 19:40:46,084 | WARNING | Disk Usage High : 90.6%
+2026-06-25 19:40:47,093 | INFO | Process Stopped : lenovovantage-(smartpaneladdin).exe
+2026-06-25 19:40:47,096 | INFO | Process Stopped : lenovovantage-(lenovoauthenticationaddin).exe
+2026-06-25 19:40:47,098 | INFO | Process Stopped : lenovovantage-(modernpreloadaddin).exe
+2026-06-25 19:40:47,099 | INFO | Process Stopped : lenovovantage-(lenovosecurityaddin).exe
+2026-06-25 19:40:47,100 | CRITICAL | Blacklisted Process : powershell.exe
+2026-06-25 19:40:53,107 | INFO | CPU Usage : 7.4%
+2026-06-25 19:40:53,109 | INFO | Memory Usage : 61.8%
+2026-06-25 19:40:53,110 | INFO | Disk Usage : 90.6%
+2026-06-25 19:40:53,111 | WARNING | Disk Usage High : 90.6%
+2026-06-25 19:40:54,118 | CRITICAL | Blacklisted Process : powershell.exe
+2026-06-25 19:41:00,126 | INFO | CPU Usage : 5.5%
+2026-06-25 19:41:00,128 | INFO | Memory Usage : 61.6%
+2026-06-25 19:41:00,130 | INFO | Disk Usage : 90.6%
+2026-06-25 19:41:00,131 | WARNING | Disk Usage High : 90.6%
+2026-06-25 19:41:01,140 | CRITICAL | Blacklisted Process : powershell.exe
+2026-06-25 19:41:07,145 | INFO | CPU Usage : 10.7%
+2026-06-25 19:41:07,148 | INFO | Memory Usage : 62.0%
+2026-06-25 19:41:07,150 | INFO | Disk Usage : 90.6%
+2026-06-25 19:41:07,151 | WARNING | Disk Usage High : 90.6%
+2026-06-25 19:41:08,158 | INFO | New Process Started : lenovovantage-(smartpaneladdin).exe
+2026-06-25 19:41:08,159 | INFO | New Process Started : lenovovantage-(lenovoauthenticationaddin).exe
+2026-06-25 19:41:08,161 | INFO | New Process Started : lenovovantage-(modernpreloadaddin).exe
+2026-06-25 19:41:08,161 | INFO | New Process Started : lenovovantage-(lenovosecurityaddin).exe
+2026-06-25 19:41:08,162 | CRITICAL | Blacklisted Process : powershell.exe
+2026-06-25 19:41:14,169 | INFO | CPU Usage : 11.3%
+2026-06-25 19:41:14,171 | INFO | Memory Usage : 61.9%
+2026-06-25 19:41:14,171 | INFO | Disk Usage : 90.6%
+2026-06-25 19:41:14,172 | WARNING | Disk Usage High : 90.6%
+2026-06-25 19:41:15,178 | INFO | New Process Started : lenovovantage-(smartdisplayaddin).exe
+2026-06-25 19:41:15,179 | INFO | Process Stopped : lenovovantage-(smartpaneladdin).exe
+2026-06-25 19:41:15,182 | INFO | Process Stopped : lenovovantage-(lenovoauthenticationaddin).exe
+2026-06-25 19:41:15,183 | INFO | Process Stopped : lenovovantage-(modernpreloadaddin).exe
+2026-06-25 19:41:15,184 | CRITICAL | Blacklisted Process : powershell.exe
+2026-06-25 19:41:21,189 | INFO | CPU Usage : 6.5%
+2026-06-25 19:41:21,192 | INFO | Memory Usage : 62.0%
+2026-06-25 19:41:21,193 | INFO | Disk Usage : 90.6%
+2026-06-25 19:41:21,194 | WARNING | Disk Usage High : 90.6%
+2026-06-25 19:41:22,202 | CRITICAL | Blacklisted Process : powershell.exe
+2026-06-25 19:41:28,209 | INFO | CPU Usage : 3.7%
+2026-06-25 19:41:28,212 | INFO | Memory Usage : 61.8%
+2026-06-25 19:41:28,214 | INFO | Disk Usage : 90.6%
+2026-06-25 19:41:28,215 | WARNING | Disk Usage High : 90.6%
+2026-06-25 19:41:29,223 | INFO | Process Stopped : calculatorapp.exe
+2026-06-25 19:41:29,225 | CRITICAL | Blacklisted Process : powershell.exe
+2026-06-25 19:41:35,239 | INFO | CPU Usage : 26.1%
+2026-06-25 19:41:35,240 | INFO | Memory Usage : 61.4%
+2026-06-25 19:41:35,241 | INFO | Disk Usage : 90.6%
+2026-06-25 19:41:35,241 | WARNING | Disk Usage High : 90.6%
+2026-06-25 19:41:36,249 | INFO | New Process Started : lenovovantage-(smartpaneladdin).exe
+2026-06-25 19:41:36,251 | INFO | New Process Started : lenovovantage-(lenovoauthenticationaddin).exe
+2026-06-25 19:41:36,252 | INFO | New Process Started : lenovovantage-(modernpreloadaddin).exe
+2026-06-25 19:41:36,253 | INFO | Process Stopped : lenovovantage-(smartdisplayaddin).exe
+2026-06-25 19:41:36,254 | CRITICAL | Blacklisted Process : powershell.exe
+2026-06-25 19:41:42,263 | INFO | CPU Usage : 3.8%
+2026-06-25 19:41:42,265 | INFO | Memory Usage : 61.2%
+2026-06-25 19:41:42,267 | INFO | Disk Usage : 90.6%
+2026-06-25 19:41:42,275 | WARNING | Disk Usage High : 90.6%
+2026-06-25 19:41:43,290 | CRITICAL | Blacklisted Process : powershell.exe
+2026-06-25 19:41:49,320 | INFO | CPU Usage : 8.6%
+2026-06-25 19:41:49,322 | INFO | Memory Usage : 60.7%
+2026-06-25 19:41:49,323 | INFO | Disk Usage : 90.6%
+2026-06-25 19:41:49,325 | WARNING | Disk Usage High : 90.6%
+2026-06-25 19:41:50,333 | INFO | Process Stopped : lenovovantage-(smartpaneladdin).exe
+2026-06-25 19:41:50,335 | INFO | Process Stopped : lenovovantage-(lenovoauthenticationaddin).exe
+2026-06-25 19:41:50,336 | INFO | Process Stopped : lenovovantage-(modernpreloadaddin).exe
+2026-06-25 19:41:50,337 | INFO | Process Stopped : lenovovantage-(lenovosecurityaddin).exe
+2026-06-25 19:41:50,339 | CRITICAL | Blacklisted Process : powershell.exe
+2026-06-25 19:41:56,352 | INFO | CPU Usage : 11.1%
+2026-06-25 19:41:56,354 | INFO | Memory Usage : 60.9%
+2026-06-25 19:41:56,355 | INFO | Disk Usage : 90.6%
+2026-06-25 19:41:56,357 | WARNING | Disk Usage High : 90.6%
+2026-06-25 19:41:57,362 | CRITICAL | Blacklisted Process : powershell.exe
+2026-06-25 19:42:03,368 | INFO | CPU Usage : 19.5%
+2026-06-25 19:42:03,370 | INFO | Memory Usage : 60.8%
+2026-06-25 19:42:03,372 | INFO | Disk Usage : 90.6%
+2026-06-25 19:42:03,373 | WARNING | Disk Usage High : 90.6%
+2026-06-25 19:42:04,378 | INFO | New Process Started : lenovovantage-(lenovosecurityaddin).exe
+2026-06-25 19:42:04,379 | CRITICAL | Blacklisted Process : powershell.exe
+2026-06-25 19:42:10,383 | INFO | CPU Usage : 10.0%
+2026-06-25 19:42:10,385 | INFO | Memory Usage : 61.2%
+2026-06-25 19:42:10,386 | INFO | Disk Usage : 90.6%
+2026-06-25 19:42:10,387 | WARNING | Disk Usage High : 90.6%
+2026-06-25 19:42:11,394 | INFO | New Process Started : lenovovantage-(smartpaneladdin).exe
+2026-06-25 19:42:11,396 | INFO | New Process Started : lenovovantage-(lenovoauthenticationaddin).exe
+2026-06-25 19:42:11,397 | INFO | New Process Started : lenovovantage-(modernpreloadaddin).exe
+2026-06-25 19:42:11,399 | CRITICAL | Blacklisted Process : powershell.exe
+2026-06-25 19:42:17,404 | INFO | CPU Usage : 8.6%
+2026-06-25 19:42:17,406 | INFO | Memory Usage : 61.6%
+2026-06-25 19:42:17,409 | INFO | Disk Usage : 90.6%
+2026-06-25 19:42:17,417 | WARNING | Disk Usage High : 90.6%
+2026-06-25 19:42:18,434 | INFO | New Process Started : lenovovantage-(smartdisplayaddin).exe
+2026-06-25 19:42:18,437 | INFO | Process Stopped : lenovovantage-(smartpaneladdin).exe
+2026-06-25 19:42:18,442 | INFO | Process Stopped : lenovovantage-(lenovoauthenticationaddin).exe
+2026-06-25 19:42:18,450 | INFO | Process Stopped : lenovovantage-(modernpreloadaddin).exe
+2026-06-25 19:42:18,453 | CRITICAL | Blacklisted Process : powershell.exe
+2026-06-25 19:42:24,480 | INFO | CPU Usage : 11.3%
+2026-06-25 19:42:24,482 | INFO | Memory Usage : 61.7%
+2026-06-25 19:42:24,483 | INFO | Disk Usage : 90.6%
+2026-06-25 19:42:24,484 | WARNING | Disk Usage High : 90.6%
+2026-06-25 19:42:25,490 | INFO | New Process Started : hxtsr.exe
+2026-06-25 19:42:25,492 | CRITICAL | Blacklisted Process : powershell.exe
+2026-06-25 19:42:31,500 | INFO | CPU Usage : 4.9%
+2026-06-25 19:42:31,502 | INFO | Memory Usage : 61.4%
+2026-06-25 19:42:31,504 | INFO | Disk Usage : 90.6%
+2026-06-25 19:42:31,505 | WARNING | Disk Usage High : 90.6%
+2026-06-25 19:42:32,515 | CRITICAL | Blacklisted Process : powershell.exe
+2026-06-25 19:42:38,522 | INFO | CPU Usage : 7.5%
+2026-06-25 19:42:38,525 | INFO | Memory Usage : 60.9%
+2026-06-25 19:42:38,527 | INFO | Disk Usage : 90.6%
+2026-06-25 19:42:38,528 | WARNING | Disk Usage High : 90.6%
+2026-06-25 19:42:39,536 | INFO | New Process Started : lenovovantage-(smartpaneladdin).exe
+2026-06-25 19:42:39,537 | INFO | New Process Started : lenovovantage-(lenovoauthenticationaddin).exe
+2026-06-25 19:42:39,538 | INFO | New Process Started : lenovovantage-(modernpreloadaddin).exe
+2026-06-25 19:42:39,539 | INFO | Process Stopped : lenovovantage-(smartdisplayaddin).exe
+2026-06-25 19:42:39,540 | INFO | Process Stopped : windowsterminal.exe
+2026-06-25 19:42:39,543 | CRITICAL | Blacklisted Process : powershell.exe
+2026-06-25 19:42:45,560 | INFO | CPU Usage : 4.4%
+2026-06-25 19:42:45,562 | INFO | Memory Usage : 60.3%
+2026-06-25 19:42:45,564 | INFO | Disk Usage : 90.6%
+2026-06-25 19:42:45,565 | WARNING | Disk Usage High : 90.6%
+2026-06-25 19:42:46,572 | INFO | Process Stopped : lenovovantage-(smartpaneladdin).exe
+2026-06-25 19:42:46,573 | INFO | Process Stopped : lenovovantage-(lenovoauthenticationaddin).exe
+2026-06-25 19:42:46,574 | INFO | Process Stopped : lenovovantage-(modernpreloadaddin).exe
+2026-06-25 19:42:46,576 | INFO | Process Stopped : lenovovantage-(lenovosecurityaddin).exe
+2026-06-25 19:42:46,578 | CRITICAL | Blacklisted Process : powershell.exe
+2026-06-25 19:42:52,585 | INFO | CPU Usage : 6.4%
+2026-06-25 19:42:52,587 | INFO | Memory Usage : 60.6%
+2026-06-25 19:42:52,589 | INFO | Disk Usage : 90.6%
+2026-06-25 19:42:52,591 | WARNING | Disk Usage High : 90.6%
+2026-06-25 19:42:53,631 | CRITICAL | Blacklisted Process : powershell.exe
+2026-06-25 19:42:59,660 | INFO | CPU Usage : 3.6%
+2026-06-25 19:42:59,662 | INFO | Memory Usage : 60.1%
+2026-06-25 19:42:59,664 | INFO | Disk Usage : 90.6%
+2026-06-25 19:42:59,672 | WARNING | Disk Usage High : 90.6%
+2026-06-25 19:43:00,688 | INFO | Process Stopped : hxtsr.exe
+2026-06-25 19:43:00,692 | CRITICAL | Blacklisted Process : powershell.exe
+2026-06-25 19:43:06,719 | INFO | CPU Usage : 15.7%
+2026-06-25 19:43:06,721 | INFO | Memory Usage : 60.6%
+2026-06-25 19:43:06,722 | INFO | Disk Usage : 90.6%
+2026-06-25 19:43:06,725 | WARNING | Disk Usage High : 90.6%
+2026-06-25 19:43:07,753 | INFO | New Process Started : lenovovantage-(smartpaneladdin).exe
+2026-06-25 19:43:07,757 | INFO | New Process Started : lenovovantage-(lenovoauthenticationaddin).exe
+2026-06-25 19:43:07,764 | INFO | New Process Started : lenovovantage-(modernpreloadaddin).exe
+2026-06-25 19:43:07,766 | INFO | New Process Started : lenovovantage-(lenovosecurityaddin).exe
+2026-06-25 19:43:07,773 | CRITICAL | Blacklisted Process : powershell.exe
+2026-06-25 19:43:13,797 | INFO | CPU Usage : 6.7%
+2026-06-25 19:43:13,800 | INFO | Memory Usage : 60.7%
+2026-06-25 19:43:13,802 | INFO | Disk Usage : 90.6%
+2026-06-25 19:43:13,810 | WARNING | Disk Usage High : 90.6%
+2026-06-25 19:43:14,820 | CRITICAL | Blacklisted Process : powershell.exe
+2026-06-25 19:43:20,876 | INFO | CPU Usage : 14.0%
+2026-06-25 19:43:20,881 | INFO | Memory Usage : 60.6%
+2026-06-25 19:43:20,891 | INFO | Disk Usage : 90.6%
+2026-06-25 19:43:20,894 | WARNING | Disk Usage High : 90.6%
+2026-06-25 19:43:21,901 | INFO | New Process Started : lenovovantage-(smartdisplayaddin).exe
+2026-06-25 19:43:21,903 | INFO | Process Stopped : lenovovantage-(smartpaneladdin).exe
+2026-06-25 19:43:21,904 | INFO | Process Stopped : lenovovantage-(lenovoauthenticationaddin).exe
+2026-06-25 19:43:21,905 | INFO | Process Stopped : lenovovantage-(modernpreloadaddin).exe
+2026-06-25 19:43:21,917 | CRITICAL | Blacklisted Process : powershell.exe
+2026-06-25 19:43:27,942 | INFO | CPU Usage : 5.0%
+2026-06-25 19:43:27,944 | INFO | Memory Usage : 60.6%
+2026-06-25 19:43:27,946 | INFO | Disk Usage : 90.6%
+2026-06-25 19:43:27,956 | WARNING | Disk Usage High : 90.6%
+2026-06-25 19:43:28,969 | CRITICAL | Blacklisted Process : powershell.exe
+2026-06-25 19:43:35,004 | INFO | CPU Usage : 16.8%
+2026-06-25 19:43:35,006 | INFO | Memory Usage : 61.1%
+2026-06-25 19:43:35,008 | INFO | Disk Usage : 90.6%
+2026-06-25 19:43:35,010 | WARNING | Disk Usage High : 90.6%
+2026-06-25 19:43:36,019 | INFO | New Process Started : lenovovantage-(smartpaneladdin).exe
+2026-06-25 19:43:36,021 | INFO | New Process Started : lenovovantage-(lenovoauthenticationaddin).exe
+2026-06-25 19:43:36,023 | INFO | New Process Started : lenovovantage-(modernpreloadaddin).exe
+2026-06-25 19:43:36,025 | INFO | Process Stopped : lenovovantage-(smartdisplayaddin).exe
+2026-06-25 19:43:36,027 | CRITICAL | Blacklisted Process : powershell.exe
+2026-06-25 19:43:42,041 | INFO | CPU Usage : 4.3%
+2026-06-25 19:43:42,044 | INFO | Memory Usage : 61.2%
+2026-06-25 19:43:42,046 | INFO | Disk Usage : 90.6%
+2026-06-25 19:43:42,058 | WARNING | Disk Usage High : 90.6%
+2026-06-25 19:43:43,076 | CRITICAL | Blacklisted Process : powershell.exe
+2026-06-25 19:43:49,125 | INFO | CPU Usage : 1.7%
+2026-06-25 19:43:49,128 | INFO | Memory Usage : 60.6%
+2026-06-25 19:43:49,130 | INFO | Disk Usage : 90.6%
+2026-06-25 19:43:49,139 | WARNING | Disk Usage High : 90.6%
+2026-06-25 19:43:50,149 | INFO | Process Stopped : lenovovantage-(smartpaneladdin).exe
+2026-06-25 19:43:50,151 | INFO | Process Stopped : lenovovantage-(lenovoauthenticationaddin).exe
+2026-06-25 19:43:50,152 | INFO | Process Stopped : lenovovantage-(modernpreloadaddin).exe
+2026-06-25 19:43:50,153 | INFO | Process Stopped : lenovovantage-(lenovosecurityaddin).exe
+2026-06-25 19:43:50,158 | CRITICAL | Blacklisted Process : powershell.exe
+2026-06-25 19:43:56,192 | INFO | CPU Usage : 5.2%
+2026-06-25 19:43:56,194 | INFO | Memory Usage : 60.5%
+2026-06-25 19:43:56,197 | INFO | Disk Usage : 90.6%
+2026-06-25 19:43:56,206 | WARNING | Disk Usage High : 90.6%
+2026-06-25 19:43:57,217 | CRITICAL | Blacklisted Process : powershell.exe
+2026-06-25 19:44:03,253 | INFO | CPU Usage : 8.7%
+2026-06-25 19:44:03,256 | INFO | Memory Usage : 60.7%
+2026-06-25 19:44:03,259 | INFO | Disk Usage : 90.6%
+2026-06-25 19:44:03,263 | WARNING | Disk Usage High : 90.6%
+2026-06-25 19:44:04,279 | CRITICAL | Blacklisted Process : powershell.exe
+2026-06-25 19:44:10,310 | INFO | CPU Usage : 2.9%
+2026-06-25 19:44:10,312 | INFO | Memory Usage : 61.3%
+2026-06-25 19:44:10,313 | INFO | Disk Usage : 90.6%
+2026-06-25 19:44:10,316 | WARNING | Disk Usage High : 90.6%
+2026-06-25 19:44:11,334 | INFO | New Process Started : lenovovantage-(smartpaneladdin).exe
+2026-06-25 19:44:11,337 | INFO | New Process Started : lenovovantage-(lenovoauthenticationaddin).exe
+2026-06-25 19:44:11,341 | INFO | New Process Started : lenovovantage-(modernpreloadaddin).exe
+2026-06-25 19:44:11,343 | INFO | New Process Started : lenovovantage-(lenovosecurityaddin).exe
+2026-06-25 19:44:11,347 | CRITICAL | Blacklisted Process : powershell.exe
+2026-06-25 19:44:17,379 | INFO | CPU Usage : 12.8%
+2026-06-25 19:44:17,383 | INFO | Memory Usage : 61.0%
+2026-06-25 19:44:17,385 | INFO | Disk Usage : 90.6%
+2026-06-25 19:44:17,396 | WARNING | Disk Usage High : 90.6%
+2026-06-25 19:44:18,412 | INFO | New Process Started : lenovovantage-(smartdisplayaddin).exe
+2026-06-25 19:44:18,415 | INFO | Process Stopped : lenovovantage-(smartpaneladdin).exe
+2026-06-25 19:44:18,421 | INFO | Process Stopped : lenovovantage-(lenovoauthenticationaddin).exe
+2026-06-25 19:44:18,428 | INFO | Process Stopped : lenovovantage-(modernpreloadaddin).exe
+2026-06-25 19:44:18,432 | CRITICAL | Blacklisted Process : powershell.exe
+2026-06-25 19:47:03,489 | INFO | CPU Usage : 11.3%
+2026-06-25 19:47:03,490 | INFO | Memory Usage : 60.4%
+2026-06-25 19:47:03,492 | INFO | Disk Usage : 90.6%
+2026-06-25 19:47:03,493 | WARNING | Disk Usage High : 90.6%
+2026-06-25 19:47:04,520 | CRITICAL | Blacklisted Process : powershell.exe
+2026-06-25 19:47:10,527 | INFO | CPU Usage : 4.0%
+2026-06-25 19:47:10,530 | INFO | Memory Usage : 61.2%
+2026-06-25 19:47:10,532 | INFO | Disk Usage : 90.6%
+2026-06-25 19:47:10,535 | WARNING | Disk Usage High : 90.6%
+2026-06-25 19:47:11,548 | INFO | New Process Started : lenovovantage-(modernpreloadaddin).exe
+2026-06-25 19:47:11,550 | INFO | New Process Started : lenovovantage-(lenovosecurityaddin).exe
+2026-06-25 19:47:11,552 | INFO | New Process Started : lenovovantage-(smartpaneladdin).exe
+2026-06-25 19:47:11,556 | INFO | New Process Started : lenovovantage-(lenovoauthenticationaddin).exe
+2026-06-25 19:47:11,561 | CRITICAL | Blacklisted Process : powershell.exe
+2026-06-25 19:49:01,880 | INFO | CPU Usage : 6.3%
+2026-06-25 19:49:01,881 | INFO | Memory Usage : 60.7%
+2026-06-25 19:49:01,882 | INFO | Disk Usage : 90.6%
+2026-06-25 19:49:01,883 | WARNING | Disk Usage High : 90.6%
+2026-06-25 19:49:02,909 | CRITICAL | Blacklisted Process : powershell.exe
+2026-06-25 19:56:20,886 | INFO | CPU Usage : 10.4%
+2026-06-25 19:56:20,889 | INFO | Memory Usage : 59.9%
+2026-06-25 19:56:20,891 | INFO | Disk Usage : 90.6%
+2026-06-25 19:56:20,892 | WARNING | Disk Usage High : 90.6%
+2026-06-25 19:56:21,920 | CRITICAL | Blacklisted Process : powershell.exe
+2026-06-25 19:56:22,272 | CRITICAL | wuauserv service stopped!
+2026-06-25 19:56:28,323 | INFO | CPU Usage : 10.4%
+2026-06-25 19:56:28,326 | INFO | Memory Usage : 59.4%
+2026-06-25 19:56:28,327 | INFO | Disk Usage : 90.6%
+2026-06-25 19:56:28,328 | WARNING | Disk Usage High : 90.6%
+2026-06-25 19:56:29,334 | INFO | Process Stopped : lenovovantage-(lenovosecurityaddin).exe
+2026-06-25 19:56:29,336 | INFO | Process Stopped : lenovovantage-(smartdisplayaddin).exe
+2026-06-25 19:56:29,338 | CRITICAL | Blacklisted Process : powershell.exe
+2026-06-25 19:56:29,743 | CRITICAL | wuauserv service stopped!
+2026-06-25 22:37:06,344 | INFO | CPU Usage : 10.4%
+2026-06-25 22:37:06,345 | INFO | Memory Usage : 60.6%
+2026-06-25 22:37:06,345 | INFO | Disk Usage : 90.8%
+2026-06-25 22:37:06,346 | WARNING | Disk Usage High : 90.8%
+2026-06-25 22:37:07,365 | CRITICAL | Blacklisted Process : powershell.exe
+2026-06-25 22:37:07,583 | CRITICAL | wuauserv service stopped!
+2026-06-25 22:37:13,623 | INFO | CPU Usage : 9.7%
+2026-06-25 22:37:13,625 | INFO | Memory Usage : 60.7%
+2026-06-25 22:37:13,626 | INFO | Disk Usage : 90.8%
+2026-06-25 22:37:13,627 | WARNING | Disk Usage High : 90.8%
+2026-06-25 22:37:14,633 | CRITICAL | Blacklisted Process : powershell.exe
+2026-06-25 22:37:14,853 | CRITICAL | wuauserv service stopped!
+2026-06-25 22:38:22,763 | INFO | CPU Usage : 16.2%
+2026-06-25 22:38:22,764 | INFO | Memory Usage : 61.1%
+2026-06-25 22:38:22,764 | INFO | Disk Usage : 90.8%
+2026-06-25 22:38:22,765 | WARNING | Disk Usage High : 90.8%
+2026-06-25 22:38:23,778 | CRITICAL | Blacklisted Process : powershell.exe
+2026-06-25 22:38:24,002 | CRITICAL | wuauserv service stopped!
+2026-06-25 22:38:30,050 | INFO | CPU Usage : 13.8%
+2026-06-25 22:38:30,051 | INFO | Memory Usage : 60.5%
+2026-06-25 22:38:30,052 | INFO | Disk Usage : 90.8%
+2026-06-25 22:38:30,053 | WARNING | Disk Usage High : 90.8%
+2026-06-25 22:38:31,057 | INFO | New Process Started : lenovovantage-(smartdisplayaddin).exe
+2026-06-25 22:38:31,058 | INFO | Process Stopped : lenovovantage-(lenovoauthenticationaddin).exe
+2026-06-25 22:38:31,058 | INFO | Process Stopped : lenovovantage-(smartpaneladdin).exe
+2026-06-25 22:38:31,059 | INFO | Process Stopped : lenovovantage-(devicesettingssystemaddin).exe
+2026-06-25 22:38:31,059 | INFO | Process Stopped : lenovovantage-(modernpreloadaddin).exe
+2026-06-25 22:38:31,060 | INFO | Process Stopped : sdxhelper.exe
+2026-06-25 22:38:31,060 | CRITICAL | Blacklisted Process : powershell.exe
+2026-06-25 22:38:31,319 | CRITICAL | wuauserv service stopped!
+2026-06-25 22:38:37,382 | INFO | CPU Usage : 3.0%
+2026-06-25 22:38:37,383 | INFO | Memory Usage : 60.4%
+2026-06-25 22:38:37,384 | INFO | Disk Usage : 90.8%
+2026-06-25 22:38:37,385 | WARNING | Disk Usage High : 90.8%
+2026-06-25 22:38:38,392 | CRITICAL | Blacklisted Process : powershell.exe
+2026-06-25 22:38:38,589 | CRITICAL | wuauserv service stopped!
+2026-06-25 22:44:07,136 | INFO | CPU Usage : 20.4%
+2026-06-25 22:44:07,137 | INFO | Memory Usage : 59.4%
+2026-06-25 22:44:07,139 | INFO | Disk Usage : 90.8%
+2026-06-25 22:44:07,140 | WARNING | Disk Usage High : 90.8%
+2026-06-25 22:44:08,159 | CRITICAL | Blacklisted Process : powershell.exe
+2026-06-25 22:44:08,387 | CRITICAL | wuauserv service stopped!
+2026-06-25 22:44:43,094 | INFO | CPU Usage : 14.3%
+2026-06-25 22:44:43,096 | INFO | Memory Usage : 60.2%
+2026-06-25 22:44:43,097 | INFO | Disk Usage : 90.8%
+2026-06-25 22:44:43,097 | WARNING | Disk Usage High : 90.8%
+2026-06-25 22:44:44,102 | CRITICAL | Blacklisted Process : powershell.exe
+2026-06-25 22:44:44,305 | CRITICAL | wuauserv service stopped!
+2026-06-25 22:51:55,494 | INFO | CPU Usage : 22.8%
+2026-06-25 22:51:55,496 | INFO | Memory Usage : 60.2%
+2026-06-25 22:51:55,497 | INFO | Disk Usage : 89.3%
+2026-06-25 22:51:56,511 | CRITICAL | Blacklisted Process : powershell.exe
+2026-06-25 22:51:56,732 | CRITICAL | wuauserv service stopped!
+2026-06-25 22:56:01,476 | INFO | CPU Usage : 10.1%
+2026-06-25 22:56:01,476 | INFO | Memory Usage : 60.1%
+2026-06-25 22:56:01,477 | INFO | Disk Usage : 89.3%
+2026-06-25 22:56:02,495 | CRITICAL | Blacklisted Process : powershell.exe
+2026-06-25 22:56:02,702 | CRITICAL | wuauserv service stopped!
+2026-06-25 22:56:17,604 | INFO | CPU Usage : 9.7%
+2026-06-25 22:56:17,605 | INFO | Memory Usage : 59.6%
+2026-06-25 22:56:17,606 | INFO | Disk Usage : 89.3%
+2026-06-25 22:56:18,625 | CRITICAL | Blacklisted Process : powershell.exe
+2026-06-25 22:56:18,817 | CRITICAL | wuauserv service stopped!
+2026-06-25 23:05:47,216 | INFO | CPU Usage : 10.0%
+2026-06-25 23:05:47,218 | INFO | Memory Usage : 61.7%
+2026-06-25 23:05:47,220 | INFO | Disk Usage : 89.3%
+2026-06-25 23:05:48,255 | CRITICAL | Blacklisted Process : powershell.exe
+2026-06-25 23:05:48,695 | CRITICAL | wuauserv service stopped!
+2026-06-25 23:05:57,185 | INFO | CPU Usage : 7.5%
+2026-06-25 23:05:57,188 | INFO | Memory Usage : 61.4%
+2026-06-25 23:05:57,190 | INFO | Disk Usage : 89.3%
+2026-06-25 23:05:58,198 | INFO | Process Stopped : lenovovantage-(modernpreloadaddin).exe
+2026-06-25 23:05:58,201 | INFO | Process Stopped : lenovovantage-(lenovoauthenticationaddin).exe
+2026-06-25 23:05:58,204 | CRITICAL | Blacklisted Process : powershell.exe
+2026-06-25 23:05:58,585 | CRITICAL | wuauserv service stopped!
+2026-06-25 23:15:16,294 | INFO | CPU Usage : 8.8%
+2026-06-25 23:15:16,312 | INFO | Memory Usage : 60.2%
+2026-06-25 23:15:16,314 | INFO | Disk Usage : 89.3%
+2026-06-25 23:15:17,338 | CRITICAL | Blacklisted Process : powershell.exe
+2026-06-25 23:15:17,699 | CRITICAL | wuauserv service stopped!
+2026-06-25 23:16:13,588 | INFO | CPU Usage : 7.2%
+2026-06-25 23:16:13,591 | INFO | Memory Usage : 59.8%
+2026-06-25 23:16:13,593 | INFO | Disk Usage : 89.3%
+2026-06-25 23:16:14,620 | CRITICAL | Blacklisted Process : powershell.exe
+2026-06-25 23:16:14,984 | CRITICAL | wuauserv service stopped!
+2026-06-25 23:16:20,141 | INFO | CPU Usage : 4.4%
+2026-06-25 23:16:20,143 | INFO | Memory Usage : 59.8%
+2026-06-25 23:16:20,146 | INFO | Disk Usage : 89.3%
+2026-06-25 23:16:21,154 | INFO | New Process Started : lenovovantage-(modernpreloadaddin).exe
+2026-06-25 23:16:21,157 | CRITICAL | Blacklisted Process : powershell.exe
+2026-06-25 23:16:21,529 | CRITICAL | wuauserv service stopped!
+2026-06-25 23:16:26,736 | INFO | CPU Usage : 10.3%
+2026-06-25 23:16:26,739 | INFO | Memory Usage : 59.8%
+2026-06-25 23:16:26,743 | INFO | Disk Usage : 89.3%
+2026-06-25 23:16:27,751 | INFO | New Process Started : lenovovantage-(smartpaneladdin).exe
+2026-06-25 23:16:27,752 | INFO | New Process Started : lenovovantage-(lenovoauthenticationaddin).exe
+2026-06-25 23:16:27,754 | INFO | Process Stopped : lenovovantage-(smartdisplayaddin).exe
+2026-06-25 23:16:27,756 | CRITICAL | Blacklisted Process : powershell.exe
+2026-06-25 23:16:28,174 | CRITICAL | wuauserv service stopped!
+2026-06-25 23:16:33,461 | INFO | CPU Usage : 12.3%
+2026-06-25 23:16:33,464 | INFO | Memory Usage : 59.5%
+2026-06-25 23:16:33,467 | INFO | Disk Usage : 89.3%
+2026-06-25 23:16:34,473 | INFO | Process Stopped : lenovovantage-(modernpreloadaddin).exe
+2026-06-25 23:16:34,476 | INFO | Process Stopped : lenovovantage-(lenovosecurityaddin).exe
+2026-06-25 23:16:34,478 | INFO | Process Stopped : lenovovantage-(smartpaneladdin).exe
+2026-06-25 23:16:34,480 | INFO | Process Stopped : lenovovantage-(lenovoauthenticationaddin).exe
+2026-06-25 23:16:34,482 | CRITICAL | Blacklisted Process : powershell.exe
+2026-06-25 23:16:34,869 | CRITICAL | wuauserv service stopped!
+2026-06-25 23:16:39,943 | INFO | CPU Usage : 2.6%
+2026-06-25 23:16:39,946 | INFO | Memory Usage : 59.4%
+2026-06-25 23:16:39,949 | INFO | Disk Usage : 89.3%
+2026-06-25 23:16:40,959 | CRITICAL | Blacklisted Process : powershell.exe
+2026-06-25 23:16:41,325 | CRITICAL | wuauserv service stopped!
+2026-06-25 23:18:35,303 | INFO | CPU Usage : 6.1%
+2026-06-25 23:18:35,305 | INFO | Memory Usage : 58.8%
+2026-06-25 23:18:35,307 | INFO | Disk Usage : 89.4%
+2026-06-25 23:18:36,334 | CRITICAL | Blacklisted Process : powershell.exe
+2026-06-25 23:18:36,689 | CRITICAL | wuauserv service stopped!
+2026-06-25 23:26:05,832 | INFO | CPU Usage : 16.0%
+2026-06-25 23:26:05,833 | INFO | Memory Usage : 59.2%
+2026-06-25 23:26:05,835 | INFO | Disk Usage : 89.4%
+2026-06-25 23:26:06,858 | CRITICAL | Blacklisted Process : powershell.exe
+2026-06-25 23:26:07,207 | CRITICAL | wuauserv service stopped!
+2026-06-25 23:34:13,477 | INFO | CPU Usage : 13.6%
+2026-06-25 23:34:13,478 | INFO | Memory Usage : 68.8%
+2026-06-25 23:34:13,479 | INFO | Disk Usage : 89.1%
+2026-06-25 23:34:14,501 | CRITICAL | Blacklisted Process : powershell.exe
+2026-06-25 23:34:14,733 | CRITICAL | wuauserv service stopped!
+2026-06-26 01:50:38,868 | INFO | CPU Usage : 32.9%
+2026-06-26 01:50:38,872 | INFO | Memory Usage : 74.9%
+2026-06-26 01:50:38,875 | INFO | Disk Usage : 89.5%
+2026-06-26 01:50:39,905 | CRITICAL | Blacklisted Process : cmd.exe
+2026-06-26 01:50:39,906 | CRITICAL | Blacklisted Process : powershell.exe
+2026-06-26 01:50:40,177 | CRITICAL | wuauserv service stopped!
+2026-06-26 01:50:45,134 | INFO | CPU Usage : 7.6%
+2026-06-26 01:50:45,138 | INFO | Memory Usage : 75.1%
+2026-06-26 01:50:45,140 | INFO | Disk Usage : 89.6%
+2026-06-26 01:50:46,147 | INFO | New Process Started : dotnet.exe
+2026-06-26 01:50:46,150 | INFO | Process Stopped : cmd.exe
+2026-06-26 01:50:46,151 | CRITICAL | Blacklisted Process : powershell.exe
+2026-06-26 01:50:46,360 | CRITICAL | wuauserv service stopped!
+2026-06-26 02:57:12,028 | INFO | CPU Usage : 21.7%
+2026-06-26 02:57:12,031 | INFO | Memory Usage : 79.7%
+2026-06-26 02:57:12,035 | INFO | Disk Usage : 90.4%
+2026-06-26 02:57:12,038 | WARNING | High Disk Usage : 90.4%
+2026-06-26 02:57:13,083 | CRITICAL | Blacklisted Process : powershell.exe
+2026-06-26 02:57:13,590 | CRITICAL | wuauserv service stopped!

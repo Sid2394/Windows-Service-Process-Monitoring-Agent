@@ -1,0 +1,8 @@
+{
+    "monitor_interval": 2,
+    "cpu_threshold": 90,
+    "memory_threshold": 85,
+    "disk_threshold": 90,
+    "show_top_processes": 10,
+    "log_level": "INFO"
+}

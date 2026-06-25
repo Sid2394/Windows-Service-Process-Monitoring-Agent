@@ -1,0 +1,84 @@
+25-06-2026,23:05:47,INFO,CPU Usage : 10.0%
+25-06-2026,23:05:47,INFO,Memory Usage : 61.7%
+25-06-2026,23:05:47,INFO,Disk Usage : 89.3%
+25-06-2026,23:05:48,CRITICAL,Blacklisted Process : powershell.exe
+25-06-2026,23:05:48,CRITICAL,wuauserv service stopped!
+25-06-2026,23:05:57,INFO,CPU Usage : 7.5%
+25-06-2026,23:05:57,INFO,Memory Usage : 61.4%
+25-06-2026,23:05:57,INFO,Disk Usage : 89.3%
+25-06-2026,23:05:58,INFO,Process Stopped : lenovovantage-(modernpreloadaddin).exe
+25-06-2026,23:05:58,INFO,Process Stopped : lenovovantage-(lenovoauthenticationaddin).exe
+25-06-2026,23:05:58,CRITICAL,Blacklisted Process : powershell.exe
+25-06-2026,23:05:58,CRITICAL,wuauserv service stopped!
+25-06-2026,23:15:16,INFO,CPU Usage : 8.8%
+25-06-2026,23:15:16,INFO,Memory Usage : 60.2%
+25-06-2026,23:15:16,INFO,Disk Usage : 89.3%
+25-06-2026,23:15:17,CRITICAL,Blacklisted Process : powershell.exe
+25-06-2026,23:15:17,CRITICAL,wuauserv service stopped!
+25-06-2026,23:16:13,INFO,CPU Usage : 7.2%
+25-06-2026,23:16:13,INFO,Memory Usage : 59.8%
+25-06-2026,23:16:13,INFO,Disk Usage : 89.3%
+25-06-2026,23:16:14,CRITICAL,Blacklisted Process : powershell.exe
+25-06-2026,23:16:14,CRITICAL,wuauserv service stopped!
+25-06-2026,23:16:20,INFO,CPU Usage : 4.4%
+25-06-2026,23:16:20,INFO,Memory Usage : 59.8%
+25-06-2026,23:16:20,INFO,Disk Usage : 89.3%
+25-06-2026,23:16:21,INFO,New Process Started : lenovovantage-(modernpreloadaddin).exe
+25-06-2026,23:16:21,CRITICAL,Blacklisted Process : powershell.exe
+25-06-2026,23:16:21,CRITICAL,wuauserv service stopped!
+25-06-2026,23:16:26,INFO,CPU Usage : 10.3%
+25-06-2026,23:16:26,INFO,Memory Usage : 59.8%
+25-06-2026,23:16:26,INFO,Disk Usage : 89.3%
+25-06-2026,23:16:27,INFO,New Process Started : lenovovantage-(smartpaneladdin).exe
+25-06-2026,23:16:27,INFO,New Process Started : lenovovantage-(lenovoauthenticationaddin).exe
+25-06-2026,23:16:27,INFO,Process Stopped : lenovovantage-(smartdisplayaddin).exe
+25-06-2026,23:16:27,CRITICAL,Blacklisted Process : powershell.exe
+25-06-2026,23:16:28,CRITICAL,wuauserv service stopped!
+25-06-2026,23:16:33,INFO,CPU Usage : 12.3%
+25-06-2026,23:16:33,INFO,Memory Usage : 59.5%
+25-06-2026,23:16:33,INFO,Disk Usage : 89.3%
+25-06-2026,23:16:34,INFO,Process Stopped : lenovovantage-(modernpreloadaddin).exe
+25-06-2026,23:16:34,INFO,Process Stopped : lenovovantage-(lenovosecurityaddin).exe
+25-06-2026,23:16:34,INFO,Process Stopped : lenovovantage-(smartpaneladdin).exe
+25-06-2026,23:16:34,INFO,Process Stopped : lenovovantage-(lenovoauthenticationaddin).exe
+25-06-2026,23:16:34,CRITICAL,Blacklisted Process : powershell.exe
+25-06-2026,23:16:34,CRITICAL,wuauserv service stopped!
+25-06-2026,23:16:39,INFO,CPU Usage : 2.6%
+25-06-2026,23:16:39,INFO,Memory Usage : 59.4%
+25-06-2026,23:16:39,INFO,Disk Usage : 89.3%
+25-06-2026,23:16:40,CRITICAL,Blacklisted Process : powershell.exe
+25-06-2026,23:16:41,CRITICAL,wuauserv service stopped!
+25-06-2026,23:18:35,INFO,CPU Usage : 6.1%
+25-06-2026,23:18:35,INFO,Memory Usage : 58.8%
+25-06-2026,23:18:35,INFO,Disk Usage : 89.4%
+25-06-2026,23:18:36,CRITICAL,Blacklisted Process : powershell.exe
+25-06-2026,23:18:36,CRITICAL,wuauserv service stopped!
+25-06-2026,23:26:05,INFO,CPU Usage : 16.0%
+25-06-2026,23:26:05,INFO,Memory Usage : 59.2%
+25-06-2026,23:26:05,INFO,Disk Usage : 89.4%
+25-06-2026,23:26:06,CRITICAL,Blacklisted Process : powershell.exe
+25-06-2026,23:26:07,CRITICAL,wuauserv service stopped!
+25-06-2026,23:34:13,INFO,CPU Usage : 13.6%
+25-06-2026,23:34:13,INFO,Memory Usage : 68.8%
+25-06-2026,23:34:13,INFO,Disk Usage : 89.1%
+25-06-2026,23:34:14,CRITICAL,Blacklisted Process : powershell.exe
+25-06-2026,23:34:14,CRITICAL,wuauserv service stopped!
+26-06-2026,01:50:38,INFO,CPU Usage : 32.9%
+26-06-2026,01:50:38,INFO,Memory Usage : 74.9%
+26-06-2026,01:50:38,INFO,Disk Usage : 89.5%
+26-06-2026,01:50:39,CRITICAL,Blacklisted Process : cmd.exe
+26-06-2026,01:50:39,CRITICAL,Blacklisted Process : powershell.exe
+26-06-2026,01:50:40,CRITICAL,wuauserv service stopped!
+26-06-2026,01:50:45,INFO,CPU Usage : 7.6%
+26-06-2026,01:50:45,INFO,Memory Usage : 75.1%
+26-06-2026,01:50:45,INFO,Disk Usage : 89.6%
+26-06-2026,01:50:46,INFO,New Process Started : dotnet.exe
+26-06-2026,01:50:46,INFO,Process Stopped : cmd.exe
+26-06-2026,01:50:46,CRITICAL,Blacklisted Process : powershell.exe
+26-06-2026,01:50:46,CRITICAL,wuauserv service stopped!
+26-06-2026,02:57:12,INFO,CPU Usage : 21.7%
+26-06-2026,02:57:12,INFO,Memory Usage : 79.7%
+26-06-2026,02:57:12,INFO,Disk Usage : 90.4%
+26-06-2026,02:57:12,WARNING,High Disk Usage : 90.4%
+26-06-2026,02:57:13,CRITICAL,Blacklisted Process : powershell.exe
+26-06-2026,02:57:13,CRITICAL,wuauserv service stopped!
